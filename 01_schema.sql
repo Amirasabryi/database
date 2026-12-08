@@ -109,7 +109,7 @@ CREATE TABLE dbo.Offices (
     is_verified   BIT NOT NULL CONSTRAINT DF_Off_ver DEFAULT 0,
     verified_by   NVARCHAR(100) NULL,
     verified_at   DATETIME2(0)  NULL,
-    updated_at    DATETIME2(0) NOT NULL CONSTRAINT DF_Off_upd DEFAULT SYSUTCDATETIME(),
+    updated_at    DATETIME2(0)  NOT NULL CONSTRAINT DF_Off_upd DEFAULT SYSUTCDATETIME(),
     CONSTRAINT CK_Off_ver CHECK (is_verified = 0 OR (verified_by IS NOT NULL AND verified_at IS NOT NULL))
 );
 GO
@@ -130,7 +130,7 @@ CREATE TABLE dbo.Services (
     is_verified     BIT NOT NULL CONSTRAINT DF_Srv_ver DEFAULT 0,
     verified_by     NVARCHAR(100) NULL,
     verified_at     DATETIME2(0)  NULL,
-    updated_at      DATETIME2(0) NOT NULL CONSTRAINT DF_Srv_upd DEFAULT SYSUTCDATETIME(),
+    updated_at      DATETIME2(0)  NOT NULL CONSTRAINT DF_Srv_upd DEFAULT SYSUTCDATETIME(),
     CONSTRAINT CK_Srv_ver CHECK (is_verified = 0 OR (verified_by IS NOT NULL AND verified_at IS NOT NULL))
 );
 GO
@@ -148,7 +148,7 @@ CREATE TABLE dbo.KnowledgeBase (
     is_verified         BIT NOT NULL CONSTRAINT DF_KB_ver DEFAULT 0,
     verified_by         NVARCHAR(100) NULL,
     verified_at         DATETIME2(0)  NULL,
-    updated_at          DATETIME2(0) NOT NULL CONSTRAINT DF_KB_upd DEFAULT SYSUTCDATETIME(),
+    updated_at          DATETIME2(0)  NOT NULL CONSTRAINT DF_KB_upd DEFAULT SYSUTCDATETIME(),
     CONSTRAINT CK_KB_has_q CHECK (question_ar IS NOT NULL OR question_en IS NOT NULL),
     CONSTRAINT CK_KB_has_a CHECK (answer_ar IS NOT NULL OR answer_en IS NOT NULL),
     CONSTRAINT CK_KB_ver CHECK (is_verified = 0 OR (verified_by IS NOT NULL AND verified_at IS NOT NULL))
