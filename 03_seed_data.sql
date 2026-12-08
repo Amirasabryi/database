@@ -76,7 +76,7 @@ EXEC dbo.usp_AddEdge N'B-1-ELV', N'B-1-COR', 3,  1, N'اخرج من المصعد
 EXEC dbo.usp_AddEdge N'B-1-DEP', N'B-1-COR', 6,  1, N'مكتب القسم على اليمين', N'The department office is on the right';
 EXEC dbo.usp_AddEdge N'A-G-ENT', N'C-G-ENT', 80, 1, N'اتجه إلى مبنى المكتبة', N'Head to the Library Building';
 EXEC dbo.usp_AddEdge N'C-G-ENT', N'C-G-LIB', 5,  1, N'المكتبة أمامك مباشرة', N'The library is straight ahead';
-EXEC dbo.usp_AddEdge N'C-G-ENT', N'C-G-CAF', 12, 1, N'الكافيتيريا على اليمين', N'The cafeteria is on the right';
+EXEC dbo.usp_AddEdge N'C-G-ENT', N'C-G-CAF', 12, 1, N'الكافيتريا على اليمين', N'The cafeteria is on the right';
 GO
 
 /* Departments */
